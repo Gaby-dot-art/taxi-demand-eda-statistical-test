@@ -1,42 +1,111 @@
-# Chicago Taxi: EDA + Hypothesis Testing (Loop → O’Hare, Rain vs No Rain)
+🚕 Taxi Trips in Chicago
+EDA + Hypothesis Testing (Loop → O’Hare, Rain vs. No Rain)
+📌 Contexto del proyecto
 
-## Project Overview
-This project analyzes Chicago taxi trip data to identify demand patterns and test whether weather affects trip duration.
-The work is split into two stages:
-1) Exploratory Data Analysis (EDA) on trip demand and company performance
-2) Hypothesis testing on trip duration from **Loop** to **O'Hare** on Saturdays, comparing **rainy vs non-rainy** days
+Las decisiones operativas en transporte urbano no deberían basarse solo en intuición.
+Factores como demanda, desempeño de proveedores y condiciones climáticas pueden tener un impacto directo en tiempos de viaje, costos y experiencia del cliente.
 
-## Data
-The dataset includes taxi trips with attributes such as pickup/dropoff areas, trip counts, company information, and trip duration.
-Weather conditions were used to label Saturdays as rainy or non-rainy for the hypothesis test.
+En este proyecto analizo datos reales de viajes en taxi en Chicago para responder dos preguntas clave desde una perspectiva de negocio y datos:
 
-## Tools & Technologies
-- Python
-- Pandas, NumPy
-- Matplotlib (and/or Seaborn)
-- SciPy (statistical testing)
-- Jupyter Notebook
+¿Cómo se comporta la demanda de viajes y el desempeño de las empresas de taxi?
 
-## Stage 1 — EDA Highlights
-- In **November 2017**, the **Loop** neighborhood led the average number of trips with **10,727 rides**, standing out as the main passenger destination.
-- Among taxi companies, **Flash Cab** showed the highest demand and market positioning, with **USD 19,558** in rides, clearly outperforming **Taxi Affiliation Services** (**USD 11,442**).
-- This behavior may be partially influenced by major seasonal events in November (e.g., **Black Friday** and **Thanksgiving**), which can significantly increase city mobility.
+¿La lluvia afecta realmente la duración de los viajes entre el centro de la ciudad (Loop) y el aeropuerto O’Hare los sábados?
 
-## Stage 2 — Hypothesis Testing
-### Research question
-Does rain affect the average trip duration from **Loop** to **O'Hare** on Saturdays?
+🎯 Objetivo del análisis
 
-### Hypotheses
-- **H0 (null):** The mean trip duration on rainy Saturdays is equal to that on non-rainy Saturdays.
-- **H1 (alternative):** The mean trip duration on rainy Saturdays is different from that on non-rainy Saturdays.
+Entender patrones de demanda y rendimiento del servicio de taxis.
 
-### Method
-A statistical test was applied to compare the two groups (rainy vs non-rainy Saturdays), using a standard significance level (alpha).
+Comparar empresas desde una perspectiva operativa.
 
-## Conclusions
-The project combines descriptive insights (demand and company performance) with statistical inference to support evidence-based decision-making.
-Results can be useful for operational planning, forecasting, and improving customer experience under different weather conditions.
+Evaluar, con evidencia estadística, si el clima impacta la duración de los viajes.
 
-## Repository Structure
-├── 01_chicago_taxi_eda_hypothesis_testing.ipynb
+Demostrar cómo los datos pueden respaldar decisiones de planificación y operación.
+
+🧠 Enfoque analítico
+
+El proyecto se desarrolló en dos etapas complementarias, combinando análisis descriptivo e inferencia estadística.
+
+🔍 Etapa 1 — Análisis Exploratorio de Datos (EDA)
+
+En esta etapa se analizó el comportamiento general del servicio:
+
+Demanda por zonas de recogida y bajada.
+
+Desempeño de empresas de taxi según volumen de viajes y facturación.
+
+Identificación de patrones temporales relevantes.
+
+Hallazgos clave
+
+En noviembre de 2017, el barrio Loop lideró la demanda con un promedio de 10.727 viajes, consolidándose como el principal punto de movilidad.
+
+Flash Cab destacó como la empresa con mayor posicionamiento, registrando aproximadamente USD 19.558 en viajes, frente a USD 11.442 de Taxi Affiliation Services.
+
+El aumento de la demanda coincide con eventos estacionales relevantes como Black Friday y Thanksgiving, lo que sugiere una fuerte influencia del contexto urbano y comercial.
+
+📊 Etapa 2 — Prueba de hipótesis (lluvia vs. no lluvia)
+Pregunta de investigación
+
+¿La lluvia afecta la duración promedio de los viajes desde Loop hasta el aeropuerto O’Hare los sábados?
+
+Hipótesis planteadas
+
+H₀ (Hipótesis nula):
+La duración promedio del viaje en sábados lluviosos es igual a la de sábados sin lluvia.
+
+H₁ (Hipótesis alternativa):
+La duración promedio del viaje en sábados lluviosos es diferente a la de sábados sin lluvia.
+
+Metodología
+
+Segmentación de los datos según condiciones climáticas.
+
+Comparación de ambos grupos mediante una prueba estadística adecuada.
+
+Uso de un nivel de significancia estándar para validar resultados.
+
+📌 Conclusiones principales
+
+El análisis demuestra cómo combinar EDA con pruebas de hipótesis permite pasar de observaciones descriptivas a conclusiones respaldadas por evidencia.
+
+Los resultados aportan información relevante para:
+
+Planificación operativa
+
+Gestión de tiempos y expectativas del cliente
+
+Análisis de riesgos asociados a condiciones climáticas
+
+Este enfoque es aplicable a escenarios reales de transporte, logística y movilidad urbana.
+
+🛠️ Herramientas utilizadas
+
+Python
+
+Pandas, NumPy (manipulación y análisis de datos)
+
+Matplotlib / Seaborn (visualización)
+
+SciPy (pruebas estadísticas)
+
+Jupyter Notebook
+
+GitHub (documentación y versionado)
+
+📂 Estructura del repositorio
+├── 01_chicago_taxi_eda_hipotesis_prueba.ipynb
 └── README.md
+
+🌱 Qué demuestra este proyecto
+
+Este análisis demuestra la capacidad de:
+
+Trabajar con datos reales y contextos urbanos complejos.
+
+Formular preguntas claras de negocio.
+
+Aplicar análisis exploratorio y estadístico de forma estructurada.
+
+Comunicar resultados de manera comprensible para audiencias no técnicas.
+
+Utilizar datos para respaldar decisiones operativas y estratégicas.
